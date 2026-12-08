@@ -4,14 +4,14 @@
     <title>Glide</title>
     <link>https://github.com/nuvoralabs/nuvora-apps/releases</link>
     <item>
-      <title>Glide 0.2.0</title>
-      <pubDate>Tue, 08 Dec 2026 18:26:01 +0000</pubDate>
-      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/glide-v0.2.0</link>
-      <sparkle:version>4</sparkle:version>
-      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <title>Glide 0.2.1</title>
+      <pubDate>Tue, 08 Dec 2026 18:32:50 +0000</pubDate>
+      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/glide-v0.2.1</link>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description>Glide for macOS 14 or later. Universal: Apple Silicon and Intel. Signed and notarized.</description>
-      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/glide-v0.2.0/Glide-0.2.0-universal.dmg" sparkle:edSignature="xuRsWnM7kgJrCInAvMEZqBJ7GTJSp0DEBqfdlUwHuty2KXawgNejzzoQvUDUjoIgKCApn2+BXDwzmu7a53iCCQ==" length="18517740" type="application/octet-stream" />
+      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/glide-v0.2.1/Glide-0.2.1-universal.dmg" sparkle:edSignature="lYP1rlMW6L8ARpS0/EAgRPsXY2HsNRSFV6+dWGvu7+yvaMVy34kJ7H2kbEqEvMsiyhWrvOsKAyq+YMOMfs4JBQ==" length="19200714" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
