@@ -6,6 +6,7 @@
 | <img src="assets/apps/weave.png" width="72" height="72" alt="Weave icon"><br>**Weave** | Dictate text and take meeting notes on your Mac with on-device transcription. | macOS 26+ · Apple Silicon | [Weave releases](https://github.com/nuvoralabs/nuvora-apps/releases?q=weave-v) |
 | <img src="assets/apps/forge.png" width="72" height="72" alt="Forge icon"><br>**Forge** | Manage Claude Code sessions across projects from one window. | macOS 14+ · Apple Silicon | [Forge releases](https://github.com/nuvoralabs/nuvora-apps/releases?q=forge-v) |
 | <img src="assets/apps/unfold.png" width="72" height="72" alt="Unfold Ribbon U icon"><br>**Unfold** | Read and edit Markdown, search folders, and peek into linked sections without losing your place. | macOS 15+ · Apple Silicon and Intel | [Unfold releases](https://github.com/nuvoralabs/nuvora-apps/releases?q=unfold-v) |
+| <img src="assets/apps/glide.png" width="72" height="72" alt="Glide icon"><br>**Glide** | Organize email into streams, respond to calendar invitations, and browse contacts and shared files. | macOS 14+ · Apple Silicon and Intel | [Glide releases](https://github.com/nuvoralabs/nuvora-apps/releases?q=glide-v) |
 
 Open the downloaded DMG and drag the app to **Applications**. The macOS builds are signed and notarized.
 
