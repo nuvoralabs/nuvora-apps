@@ -4,14 +4,35 @@
     <title>Glide</title>
     <link>https://github.com/nuvoralabs/nuvora-apps/releases</link>
     <item>
-      <title>Glide 0.2.1</title>
-      <pubDate>Tue, 08 Dec 2026 18:32:50 +0000</pubDate>
-      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/glide-v0.2.1</link>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <title>Glide 0.3.0</title>
+      <pubDate>Wed, 09 Dec 2026 21:39:44 +0000</pubDate>
+      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/glide-v0.3.0</link>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>Glide for macOS 14 or later. Universal: Apple Silicon and Intel. Signed and notarized.</description>
-      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/glide-v0.2.1/Glide-0.2.1-universal.dmg" sparkle:edSignature="lYP1rlMW6L8ARpS0/EAgRPsXY2HsNRSFV6+dWGvu7+yvaMVy34kJ7H2kbEqEvMsiyhWrvOsKAyq+YMOMfs4JBQ==" length="19200714" type="application/octet-stream" />
+      <description sparkle:descriptionFormat="markdown">Glide 0.3.0 makes it faster to work through a busy inbox and brings Microsoft 365 accounts into the workspace.
+
+### Email
+
+- Open an uncached message and its subject, sender, recipients, and available preview appear while the body loads. Switching between conversations and filtering large inboxes is faster.
+- Delete a message with Backspace, the toolbar, or a swipe. A departing row slides left and dissolves. If the conversation still contains other messages, it stays in place.
+- Read a whole conversation across folders, including replies sent from another device. Choose a thread layout in Settings or double-click a message to open it in its own window.
+- Edit drafts directly from the Drafts list or in a compose window. Find recipients with contact suggestions, format rich text, and paste Markdown.
+
+### Workspace
+
+- Connect Microsoft 365 to work with Outlook mail and calendars, OneDrive, contacts, Microsoft To Do, and OneNote.
+- Compare up to four calendar time zones. Draw, move, and resize events, or copy an event and choose **Paste here** on another day.
+- Archive contacts and restore them from the Archive tab. Find files across connected drives and organize them with personal tags and collections stored on your Mac.
+- Customize the order and visibility of folders in the email sidebar. Drafts and smart folders can appear only when they contain messages.
+
+### Automation
+
+- Add custom metadata to records. Build email workflows that classify messages, extract deadlines, apply labels, and create tasks, notes, or calendar events. Preview a workflow on a message and inspect its run history.
+- Import and export workflow definitions as YAML. Use the bundled CLI or connect an MCP client while Glide is open. In **Settings → Agent access**, choose which workspaces, accounts, and actions each client can access and which changes require confirmation.
+
+Requires macOS 14 or later. The download includes both Apple silicon and Intel versions.</description>
+      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/glide-v0.3.0/Glide-0.3.0-universal.dmg" sparkle:edSignature="EXsgIXmEid8bldftH+lNfeYDO0OBmPrKwrQyQMq6sRFAFX2hIGu/MAXSRZN7BaUTCtCxfHPQEU8VzECiJLy1Dw==" length="30324243" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
