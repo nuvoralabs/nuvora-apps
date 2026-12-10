@@ -4,35 +4,32 @@
     <title>Glide</title>
     <link>https://github.com/nuvoralabs/nuvora-apps/releases</link>
     <item>
-      <title>Glide 0.3.0</title>
-      <pubDate>Wed, 09 Dec 2026 21:39:44 +0000</pubDate>
-      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/glide-v0.3.0</link>
-      <sparkle:version>6</sparkle:version>
-      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <title>Glide 0.3.1</title>
+      <pubDate>Thu, 10 Dec 2026 10:16:28 +0000</pubDate>
+      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/glide-v0.3.1</link>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:descriptionFormat="markdown">Glide 0.3.0 makes it faster to work through a busy inbox and brings Microsoft 365 accounts into the workspace.
+      <description sparkle:descriptionFormat="markdown">### Inline images in email drafts
 
-### Email
+Newsletter images can now travel with the email. Use an image source such as `cid:banner.png` in your draft HTML and attach a file with the same name. The image appears in the composer when you reopen the draft, and Glide embeds it when sending.
 
-- Open an uncached message and its subject, sender, recipients, and available preview appear while the body loads. Switching between conversations and filtering large inboxes is faster.
-- Delete a message with Backspace, the toolbar, or a swipe. A departing row slides left and dissolves. If the conversation still contains other messages, it stays in place.
-- Read a whole conversation across folders, including replies sent from another device. Choose a thread layout in Settings or double-click a message to open it in its own window.
-- Edit drafts directly from the Drafts list or in a compose window. Find recipients with contact suggestions, format rich text, and paste Markdown.
+- CLI and MCP clients can set `inline: true` or supply a custom `contentId` on the first upload chunk. Read the draft with `bodyFormat: "html"` to check the image references and attachment IDs before sending.
+- Newsletter HTML preserves rounded corners, hidden preview text, supported dark-mode style rules, and placeholder links such as `{{unsubscribe_url}}`.
 
-### Workspace
+### Reading mail
 
-- Connect Microsoft 365 to work with Outlook mail and calendars, OneDrive, contacts, Microsoft To Do, and OneNote.
-- Compare up to four calendar time zones. Draw, move, and resize events, or copy an event and choose **Paste here** on another day.
-- Archive contacts and restore them from the Archive tab. Find files across connected drives and organize them with personal tags and collections stored on your Mac.
-- Customize the order and visibility of folders in the email sidebar. Drafts and smart folders can appear only when they contain messages.
+- Collapse the message header to give the email more room. Glide remembers your choice across the reading pane and separate message windows.
+- Jira cards bring the resulting status, assignee, and latest comment into view. Expand the history for intermediate changes. GitHub workflow cards surface the run outcome, job details, and a link to the run.
+- Deleting the last message in a date group keeps a neighboring message selected when one is available.
 
-### Automation
+### Mail cleanup
 
-- Add custom metadata to records. Build email workflows that classify messages, extract deadlines, apply labels, and create tasks, notes, or calendar events. Preview a workflow on a message and inspect its run history.
-- Import and export workflow definitions as YAML. Use the bundled CLI or connect an MCP client while Glide is open. In **Settings → Agent access**, choose which workspaces, accounts, and actions each client can access and which changes require confirmation.
+- Set a stream to archive messages, move them to Trash, or archive first and move them to Trash later. Mail rules can also move a message to Trash immediately or after an archive interval.
+- Open Background Jobs to see sync, automation, and cleanup activity, or start cleanup manually. Scheduled cleanup runs every 30 minutes while Glide is open.
 
-Requires macOS 14 or later. The download includes both Apple silicon and Intel versions.</description>
-      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/glide-v0.3.0/Glide-0.3.0-universal.dmg" sparkle:edSignature="EXsgIXmEid8bldftH+lNfeYDO0OBmPrKwrQyQMq6sRFAFX2hIGu/MAXSRZN7BaUTCtCxfHPQEU8VzECiJLy1Dw==" length="30324243" type="application/octet-stream" />
+Requires macOS 14 or later. Includes Apple silicon and Intel builds.</description>
+      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/glide-v0.3.1/Glide-0.3.1-universal.dmg" sparkle:edSignature="f3/kiZglEMWjNvNkUXbtVwvWGMYA2IYG4RcQ4kW7JIs1aFjTNlngcTvCdwJvliOAcsbJPgPcOPoYoNAFVSXJAQ==" length="30983227" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
