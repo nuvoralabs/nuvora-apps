@@ -4,32 +4,55 @@
     <title>Glide</title>
     <link>https://github.com/nuvoralabs/nuvora-apps/releases</link>
     <item>
-      <title>Glide 0.3.1</title>
-      <pubDate>Thu, 10 Dec 2026 10:16:28 +0000</pubDate>
-      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/glide-v0.3.1</link>
-      <sparkle:version>7</sparkle:version>
-      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <title>Glide 0.4.0</title>
+      <pubDate>Fri, 11 Dec 2026 10:15:12 +0000</pubDate>
+      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/glide-v0.4.0</link>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:descriptionFormat="markdown">### Inline images in email drafts
+      <description sparkle:descriptionFormat="markdown">### Spaces
 
-Newsletter images can now travel with the email. Use an image source such as `cid:banner.png` in your draft HTML and attach a file with the same name. The image appears in the composer when you reopen the draft, and Glide embeds it when sending.
+A Space collects the mail, events, people, tasks, notes and files of one piece of work. Open **Spaces** in the module bar and choose **+**.
 
-- CLI and MCP clients can set `inline: true` or supply a custom `contentId` on the first upload chunk. Read the draft with `bodyFormat: "html"` to check the image references and attachment IDs before sending.
-- Newsletter HTML preserves rounded corners, hidden preview text, supported dark-mode style rules, and placeholder links such as `{{unsubscribe_url}}`.
+- Start from a template: Project, Client, Release, Trip, Personal project, Area, Topic or Collection. Templates with an end have a state and an optional date, and can add starter tasks.
+- Add rules for people, domains and subject words. Before you create the Space, the sheet shows what each rule matches.
+- A Space refers to records instead of copying them. One record can be in several Spaces, from any workspace. Adding an email adds the rest of its conversation.
+- **Suggestions** lists recent mail that resembles the Space. Add or dismiss each one.
+- Ask a question at the bottom of a Space. The answer uses up to eight of its records, on this Mac, and each source opens its record.
 
-### Reading mail
+### Plan your day
 
-- Collapse the message header to give the email more room. Glide remembers your choice across the reading pane and separate message windows.
-- Jira cards bring the resulting status, assignee, and latest comment into view. Expand the history for intermediate changes. GitHub workflow cards surface the run outcome, job details, and a link to the run.
-- Deleting the last message in a date group keeps a neighboring message selected when one is available.
+- The Tasks module shows your working day beside the task list: events, planned tasks, free time and suggested times.
+- Choose **Plan** on a task to place it in your next free time, or **Suggest times** to plan every task that has an estimate.
+- Unfinished work moves forward to the next working day. Choose how in Settings.
+- Close a task's details, or hide the plan, to give the list the full width.
 
-### Mail cleanup
+### Recognized files
 
-- Set a stream to archive messages, move them to Trash, or archive first and move them to Trash later. Mail rules can also move a message to Trash immediately or after an archive interval.
-- Open Background Jobs to see sync, automation, and cleanup activity, or start cleanup manually. Scheduled cleanup runs every 30 minutes while Glide is open.
+- Glide reads attachments and recognizes invoices, receipts, invitations, contracts, bookings, quotes and spreadsheets.
+- A card under the message shows the key facts, with buttons to add a task, add a booking to the calendar, respond to an invitation or save the file. Correct a fact if Glide got it wrong.
+- Signature logos and pasted images no longer count as attachments.
+
+### Invitations
+
+- Beside an invitation reply, see how every guest answered the event.
+
+### New look
+
+- Every module follows the new Glide design: Today, Inbox, Calendar, Tasks, Notes, Spaces, Contacts, Files, Compose and Settings.
+
+### Agent access
+
+- Permissions are grouped in tabs: Email, Calendar, Contacts, Tasks &amp; Notes, Files, Spaces, Workflows and Appearance.
+- Set a whole tab to None, Read only, Safe or All. Safe allows reading, creating and editing, but no deleting or sending. Permissions that remove data or send mail are labeled.
+- Permission changes apply only when you choose **Save**.
+- Regenerate a client's token. The old token stops working at once.
+- Duplicate a client to set up another one with the same permissions.
+- Activity is grouped by day. Filter it by client, result or action, or clear it.
+- Agents can list, create, fill and ask Spaces, and set Space rules when creating one.
 
 Requires macOS 14 or later. Includes Apple silicon and Intel builds.</description>
-      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/glide-v0.3.1/Glide-0.3.1-universal.dmg" sparkle:edSignature="f3/kiZglEMWjNvNkUXbtVwvWGMYA2IYG4RcQ4kW7JIs1aFjTNlngcTvCdwJvliOAcsbJPgPcOPoYoNAFVSXJAQ==" length="30983227" type="application/octet-stream" />
+      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/glide-v0.4.0/Glide-0.4.0-universal.dmg" sparkle:edSignature="/8RULBL3/yFpIZ8mdOfZ+X30JeYpOgOG5YYJuipVZ7hd4tcu3kBsCmrYa7BkndBKzGbm9ueLNdGP7P5V6uA7Ag==" length="33943917" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
