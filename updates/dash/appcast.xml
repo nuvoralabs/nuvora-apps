@@ -4,35 +4,30 @@
     <title>Dash</title>
     <link>https://github.com/nuvoralabs/nuvora-apps/releases</link>
     <item>
-      <title>Dash 0.9.0</title>
-      <pubDate>Tue, 15 Dec 2026 16:55:34 +0000</pubDate>
-      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/dash-v0.9.0</link>
-      <sparkle:version>13</sparkle:version>
-      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+      <title>Dash 0.10.0</title>
+      <pubDate>Tue, 15 Dec 2026 21:28:48 +0000</pubDate>
+      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/dash-v0.10.0</link>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:descriptionFormat="markdown">Dash 0.9.0 adds 43 tools for drawing systems, simulating traffic, and presenting the results. Switch between **Design**, **Animate**, and **Present** to bring the tools you need into reach. Search the library by name or purpose, then pin up to three favorites per mode in each workspace.
+      <description sparkle:descriptionFormat="markdown">Dash 0.10.0 gives you finer control over arrows and components. Right-click an object to open **Inspector → Properties**. Drag a slider to preview a change on the canvas, or type an exact value.
 
-## Try Flow Painter
+## Try it on a message flow
 
-Open **New canvas → Animations → Message Loop** and choose **Animate**. Click the route from Checkout to Orders API, then the one from Orders API to Payments. Choose a marker and travel time, then click **Apply Flow Painter**. The second delivery waits for the first to arrive.
+Open **New canvas → Animations → Message Loop** and right-click the line from Orders API to Payments. Choose **Elbow**, adjust the bend radius, then put a circle at the start and a triangle at the end. **Swap** exchanges the arrowheads while messages keep moving in their original direction.
 
 ## What’s new
 
-- **Draw the structure.** Group services in containers that resize around them, assign ownership with swimlanes, or drag between table fields to show a relationship. Portals take you to a specific node on another canvas.
-- **Test a failure.** Send a burst of requests, split traffic between workers, and watch what happens when one goes offline. Add counters or charts, then pause at a breakpoint to inspect the payload.
-- **Direct the story.** Frame a camera shot, reveal a branch, or magnify one service in a floating inset. Turn a decision into an audience poll with a timed default. Press **L** to toggle the laser pointer during playback.
-- **Show the details.** Place code, JSON, terminal examples, Markdown notes, and legends beside the diagram. Add a screenshot to a browser or device frame.
-- **Review a draft.** Ask Dash to expand a service, connect nodes, explain a path, or generate a simulation. Use local rules or Apple Intelligence on supported Macs. Review proposed changes before applying them.
-- **Use an external agent.** All 43 tools are available through `dashctl tool list` and the `dash_tool` MCP tool. Agents can preview edits and combine local operations into one undoable change.
-
-## Narration
-
-**Story → Narration → Optimize for built-in speakers** adjusts playback on your Mac’s speakers. Headphones and exported audio keep the original sound.
+- **Arrows.** Choose from six options at each end and adjust their size. Set line width, color, opacity and caps. Use solid, dashed, dotted or dash-dot strokes to distinguish routes.
+- **Labels.** Change the text size and color, or turn off the label background. Dash now keeps the actual line color and width visible while you edit a selected arrow.
+- **Components.** Set border color, width and pattern independently of the fill. Round the corners, try a tinted or solid fill, or leave the interior clear. Adjust fill opacity separately from the whole object and choose a shadow.
+- **Multi-selection.** Shift-click several objects to style them together. Locked objects stay unchanged. A single undo reverses the whole slider drag.
+- **CLI and MCP.** Use the same styling fields with `dashctl node update`, `dashctl edge update`, `dash_node` and `dash_edge`. Styles are saved in readable `.dash` files.
 
 ## Installation
 
-In Dash, choose **Check for Updates**, or download **Dash-0.9.0-arm64.dmg** and drag Dash into **Applications**. Requires **macOS 14 or later on Apple silicon**. Optional Apple Intelligence drafts require macOS 26 or later with Apple Intelligence enabled.</description>
-      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/dash-v0.9.0/Dash-0.9.0-arm64.dmg" sparkle:edSignature="WPDJ0Fam18WZi4eyWcMHroG6klOzJA3TNG/lR8cM4O3BS8p5to67by9Pm5G0VTairAKWw40BRZhYDj/4nz4YAg==" length="24066408" type="application/octet-stream" />
+In Dash, choose **Check for Updates**, or download **Dash-0.10.0-arm64.dmg** and drag Dash into **Applications**. Requires **macOS 14 or later on Apple silicon**.</description>
+      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/dash-v0.10.0/Dash-0.10.0-arm64.dmg" sparkle:edSignature="sQ61fEpaAVSVBb//2kgYDZtNXG+3Su0nRAJVS8TY7NdSJpacLuCFxOyYwHud9tFobhUKGAJJaewBqBgXuk1pAQ==" length="24081611" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
