@@ -4,34 +4,35 @@
     <title>Dash</title>
     <link>https://github.com/nuvoralabs/nuvora-apps/releases</link>
     <item>
-      <title>Dash 0.8.0</title>
-      <pubDate>Tue, 15 Dec 2026 12:54:18 +0000</pubDate>
-      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/dash-v0.8.0</link>
-      <sparkle:version>12</sparkle:version>
-      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <title>Dash 0.9.0</title>
+      <pubDate>Tue, 15 Dec 2026 16:55:34 +0000</pubDate>
+      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/dash-v0.9.0</link>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:descriptionFormat="markdown">Dash is a diagram editor for Mac. Draw a system, follow a message through it, and turn the same canvas into a presentation your audience can steer.
+      <description sparkle:descriptionFormat="markdown">Dash 0.9.0 adds 43 tools for drawing systems, simulating traffic, and presenting the results. Switch between **Design**, **Animate**, and **Present** to bring the tools you need into reach. Search the library by name or purpose, then pin up to three favorites per mode in each workspace.
 
-## Try the OAuth walkthrough
+## Try Flow Painter
 
-Choose **New canvas → Animations → How OAuth 2.0 works** and press **⌘P**. A day planner asks to read your calendar. Allow access to follow the authorization code and token exchange, or decline to see where the flow stops. Both paths have a narrated opening and closing.
+Open **New canvas → Animations → Message Loop** and choose **Animate**. Click the route from Checkout to Orders API, then the one from Orders API to Payments. Choose a marker and travel time, then click **Apply Flow Painter**. The second delivery waits for the first to arrive.
 
-## In this first release
+## What’s new
 
-- Organize canvases in folder-backed workspaces. Use the minimap to pan or double-click it to fit the drawing. Each diagram lives in a readable `.dash` YAML file you can track in Git.
-- Search 3,400 illustrations and symbols. Choose which collections appear first in each workspace.
-- Animate individual messages, stagger a burst, split traffic across routes, or wait for several services to finish. Pause, scrub and replay the flow.
-- Add camera moves, subtitles, timed decisions and narration to a story. Share an interactive HTML file that plays offline.
-- Let an external agent draw through `dashctl` or MCP. Preview its proposed changes on the canvas before accepting them.
+- **Draw the structure.** Group services in containers that resize around them, assign ownership with swimlanes, or drag between table fields to show a relationship. Portals take you to a specific node on another canvas.
+- **Test a failure.** Send a burst of requests, split traffic between workers, and watch what happens when one goes offline. Add counters or charts, then pause at a breakpoint to inspect the payload.
+- **Direct the story.** Frame a camera shot, reveal a branch, or magnify one service in a floating inset. Turn a decision into an audience poll with a timed default. Press **L** to toggle the laser pointer during playback.
+- **Show the details.** Place code, JSON, terminal examples, Markdown notes, and legends beside the diagram. Add a screenshot to a browser or device frame.
+- **Review a draft.** Ask Dash to expand a service, connect nodes, explain a path, or generate a simulation. Use local rules or Apple Intelligence on supported Macs. Review proposed changes before applying them.
+- **Use an external agent.** All 43 tools are available through `dashctl tool list` and the `dash_tool` MCP tool. Agents can preview edits and combine local operations into one undoable change.
+
+## Narration
+
+**Story → Narration → Optimize for built-in speakers** adjusts playback on your Mac’s speakers. Headphones and exported audio keep the original sound.
 
 ## Installation
 
-Download **Dash-0.8.0-arm64.dmg** and drag Dash into **Applications**. Requires **macOS 14 or later on Apple silicon**. The app and disk image are signed and notarized.
-
-For optional offline narration, choose **Story → Narration → Install voices**. The four voices share a one-time download of about 129 MB. MP4 export requires FFmpeg with libx264.
-
-Dash checks for updates through Sparkle. Usage reporting is opt-in.</description>
-      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/dash-v0.8.0/Dash-0.8.0-arm64.dmg" sparkle:edSignature="kpvp8JCKDRcFShBg3cZ5hZMAQMCCE3UWLmtu2E+9oHJLZy43Fh3uURTMVLDNTvpmuFm+xWq6SM0CV6dwOlBcCA==" length="23973478" type="application/octet-stream" />
+In Dash, choose **Check for Updates**, or download **Dash-0.9.0-arm64.dmg** and drag Dash into **Applications**. Requires **macOS 14 or later on Apple silicon**. Optional Apple Intelligence drafts require macOS 26 or later with Apple Intelligence enabled.</description>
+      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/dash-v0.9.0/Dash-0.9.0-arm64.dmg" sparkle:edSignature="WPDJ0Fam18WZi4eyWcMHroG6klOzJA3TNG/lR8cM4O3BS8p5to67by9Pm5G0VTairAKWw40BRZhYDj/4nz4YAg==" length="24066408" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
