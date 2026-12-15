@@ -11,7 +11,9 @@
 
 ## Frame
 
-**Show what you mean.** Draw over a live demo, mark up a screenshot, or record a walkthrough with your voice and camera.
+**Show what you mean.**
+
+Frame lets you draw directly over any app while you present. Circle a button, hold Space to click it, then highlight what changed. For teammates who missed the demo, capture the steps in a marked-up screenshot or record a walkthrough with your voice and camera.
 
 <details>
 <summary><strong>Explore 10 Frame features</strong></summary>
@@ -37,7 +39,9 @@
 
 ## Weave
 
-**Speak freely. Write effortlessly.** Dictate into any app and take notes alongside a live meeting transcript. Your Mac transcribes the audio locally.
+**Speak freely. Write effortlessly.**
+
+Dictate a reply in any app or follow a live meeting transcript as you take notes. Weave picks up names and technical terms from project folders you choose. It transcribes speech on your Mac, so your audio stays on the device and no bot joins your calls.
 
 <details>
 <summary><strong>Explore 10 Weave features</strong></summary>
@@ -63,7 +67,9 @@
 
 ## Forge
 
-**One workspace. Many agents.** Run Claude Code, Codex, and Cursor across projects. See which sessions need a decision and answer them from one board.
+**One workspace. Many agents.**
+
+Run Claude Code, Codex, and Cursor side by side, with a separate Git worktree for each task. While one agent runs tests and another works on a fix, Forge brings their questions, approval requests, and finished work to one board. Respond there or pick up the conversation in Slack.
 
 <details>
 <summary><strong>Explore 10 Forge features</strong></summary>
@@ -89,7 +95,9 @@
 
 ## Unfold
 
-**Give your Markdown room to breathe.** Open a README as a finished document, follow links through a folder of notes, and switch to editing with ⌘E.
+**Give your Markdown room to breathe.**
+
+Open a Markdown file in Finder and read it with diagrams, math, and code rendered right on your Mac. Follow links through a folder of notes. When another app updates a file, jump straight to the changed section. Press ⌘E to edit the source beside a live preview.
 
 <details>
 <summary><strong>Explore 10 Unfold features</strong></summary>
@@ -115,7 +123,9 @@
 
 ## Glide
 
-**Your work, beautifully connected.** Give each project a Space where conversations, meetings, tasks, notes, and files stay together. Turn a request in your inbox into time on your calendar.
+**Your work, beautifully connected.**
+
+Glide brings email, calendars, tasks, notes, and files together in a Space for each project. Before a client call, ask what deadline you agreed on and open the original conversation to check. Then find a gap between meetings and schedule the work.
 
 <details>
 <summary><strong>Explore 10 Glide features</strong></summary>
@@ -141,7 +151,9 @@
 
 ## Dash
 
-**Diagrams that tell stories.** Draw a system with an AI agent, follow a message from service to service, and let your audience choose what happens next.
+**Diagrams that tell stories.**
+
+Sketch a system on an infinite canvas or ask an AI agent to draw it with you. Animate a request as it travels between services, then turn the same diagram into a narrated walkthrough. At a decision point, let your audience choose which path to follow.
 
 <details>
 <summary><strong>Explore 10 Dash features</strong></summary>
@@ -169,7 +181,9 @@
 
 ## StackHelm
 
-**Your entire stack, under control.** Start a local development environment in the right order, watch its services, and trace a failure across logs from one window.
+**Your entire stack, under control.**
+
+Point StackHelm at a project folder to find its development servers and Docker Compose services. Set the API to start only once the database is ready. If a service fails, search the logs across your stack and restart it from the same window.
 
 <details>
 <summary><strong>Explore 10 StackHelm features</strong></summary>
