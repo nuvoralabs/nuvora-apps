@@ -13,8 +13,6 @@
 
 **Show what you mean.** Draw over a live demo, mark up a screenshot, or record a walkthrough with your voice and camera.
 
-[**Frame downloads & release notes ↗**](https://github.com/nuvoralabs/nuvora-apps/releases?q=frame) &nbsp; <sub>macOS&nbsp;14+&nbsp;·&nbsp;Apple&nbsp;silicon&nbsp;and&nbsp;Intel</sub>
-
 <details>
 <summary><strong>Explore 10 Frame features</strong></summary>
 
@@ -31,13 +29,15 @@
 
 </details>
 
+[**Frame downloads & release notes ↗**](https://github.com/nuvoralabs/nuvora-apps/releases?q=frame) &nbsp; <sub>macOS&nbsp;14+&nbsp;·&nbsp;Apple&nbsp;silicon&nbsp;and&nbsp;Intel</sub>
+
+<br>
+
 <img align="right" src="assets/apps/weave.png" width="88" alt="">
 
 ## Weave
 
 **Speak freely. Write effortlessly.** Dictate into any app and take notes alongside a live meeting transcript. Your Mac transcribes the audio locally.
-
-[**Weave downloads & release notes ↗**](https://github.com/nuvoralabs/nuvora-apps/releases?q=weave) &nbsp; <sub>macOS&nbsp;26+&nbsp;·&nbsp;Apple&nbsp;silicon</sub>
 
 <details>
 <summary><strong>Explore 10 Weave features</strong></summary>
@@ -55,13 +55,15 @@
 
 </details>
 
+[**Weave downloads & release notes ↗**](https://github.com/nuvoralabs/nuvora-apps/releases?q=weave) &nbsp; <sub>macOS&nbsp;26+&nbsp;·&nbsp;Apple&nbsp;silicon</sub>
+
+<br>
+
 <img align="right" src="assets/apps/forge.png" width="88" alt="">
 
 ## Forge
 
 **One workspace. Many agents.** Run Claude Code, Codex, and Cursor across projects. See which sessions need a decision and answer them from one board.
-
-[**Forge downloads & release notes ↗**](https://github.com/nuvoralabs/nuvora-apps/releases?q=forge) &nbsp; <sub>macOS&nbsp;14+&nbsp;·&nbsp;Apple&nbsp;silicon</sub>
 
 <details>
 <summary><strong>Explore 10 Forge features</strong></summary>
@@ -79,13 +81,15 @@
 
 </details>
 
+[**Forge downloads & release notes ↗**](https://github.com/nuvoralabs/nuvora-apps/releases?q=forge) &nbsp; <sub>macOS&nbsp;14+&nbsp;·&nbsp;Apple&nbsp;silicon</sub>
+
+<br>
+
 <img align="right" src="assets/apps/unfold.png" width="88" alt="">
 
 ## Unfold
 
 **Give your Markdown room to breathe.** Open a README as a finished document, follow links through a folder of notes, and switch to editing with ⌘E.
-
-[**Unfold downloads & release notes ↗**](https://github.com/nuvoralabs/nuvora-apps/releases?q=unfold) &nbsp; <sub>macOS&nbsp;15+&nbsp;·&nbsp;Apple&nbsp;silicon&nbsp;and&nbsp;Intel</sub>
 
 <details>
 <summary><strong>Explore 10 Unfold features</strong></summary>
@@ -103,13 +107,15 @@
 
 </details>
 
+[**Unfold downloads & release notes ↗**](https://github.com/nuvoralabs/nuvora-apps/releases?q=unfold) &nbsp; <sub>macOS&nbsp;15+&nbsp;·&nbsp;Apple&nbsp;silicon&nbsp;and&nbsp;Intel</sub>
+
+<br>
+
 <img align="right" src="assets/apps/glide.png" width="88" alt="">
 
 ## Glide
 
 **Your work, beautifully connected.** Give each project a Space where conversations, meetings, tasks, notes, and files stay together. Turn a request in your inbox into time on your calendar.
-
-[**Glide downloads & release notes ↗**](https://github.com/nuvoralabs/nuvora-apps/releases?q=glide) &nbsp; <sub>macOS&nbsp;14+&nbsp;·&nbsp;Apple&nbsp;silicon&nbsp;and&nbsp;Intel</sub>
 
 <details>
 <summary><strong>Explore 10 Glide features</strong></summary>
@@ -127,13 +133,15 @@
 
 </details>
 
+[**Glide downloads & release notes ↗**](https://github.com/nuvoralabs/nuvora-apps/releases?q=glide) &nbsp; <sub>macOS&nbsp;14+&nbsp;·&nbsp;Apple&nbsp;silicon&nbsp;and&nbsp;Intel</sub>
+
+<br>
+
 <img align="right" src="assets/apps/dash.png" width="88" alt="">
 
 ## Dash
 
 **Diagrams that tell stories.** Draw a system with an AI agent, follow a message from service to service, and let your audience choose what happens next.
-
-[**Dash downloads & release notes ↗**](https://github.com/nuvoralabs/nuvora-apps/releases?q=dash) &nbsp; <sub>macOS&nbsp;14+&nbsp;·&nbsp;Apple&nbsp;silicon</sub>
 
 <details>
 <summary><strong>Explore 10 Dash features</strong></summary>
@@ -153,13 +161,15 @@
 
 </details>
 
+[**Dash downloads & release notes ↗**](https://github.com/nuvoralabs/nuvora-apps/releases?q=dash) &nbsp; <sub>macOS&nbsp;14+&nbsp;·&nbsp;Apple&nbsp;silicon</sub>
+
+<br>
+
 <img align="right" src="assets/apps/stackhelm.png" width="88" alt="">
 
 ## StackHelm
 
 **Your entire stack, under control.** Start a local development environment in the right order, watch its services, and trace a failure across logs from one window.
-
-[**StackHelm downloads & release notes ↗**](https://github.com/nuvoralabs/nuvora-apps/releases?q=stackhelm) &nbsp; <sub>macOS&nbsp;11+&nbsp;·&nbsp;Apple&nbsp;silicon&nbsp;and&nbsp;Intel&nbsp;·&nbsp;Linux&nbsp;x86-64</sub>
 
 <details>
 <summary><strong>Explore 10 StackHelm features</strong></summary>
@@ -176,6 +186,10 @@
 10. **Command palette** — Press ⌘K to find, start, stop, or configure a service by name.
 
 </details>
+
+[**StackHelm downloads & release notes ↗**](https://github.com/nuvoralabs/nuvora-apps/releases?q=stackhelm) &nbsp; <sub>macOS&nbsp;11+&nbsp;·&nbsp;Apple&nbsp;silicon&nbsp;and&nbsp;Intel&nbsp;·&nbsp;Linux&nbsp;x86-64</sub>
+
+<br>
 
 ## Installation
 
