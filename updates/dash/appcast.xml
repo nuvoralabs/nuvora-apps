@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Dash</title>
+    <link>https://github.com/nuvoralabs/nuvora-apps/releases</link>
+    <item>
+      <title>Dash 0.8.0</title>
+      <pubDate>Tue, 15 Dec 2026 12:54:18 +0000</pubDate>
+      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/dash-v0.8.0</link>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:descriptionFormat="markdown">Dash is a diagram editor for Mac. Draw a system, follow a message through it, and turn the same canvas into a presentation your audience can steer.
+
+## Try the OAuth walkthrough
+
+Choose **New canvas → Animations → How OAuth 2.0 works** and press **⌘P**. A day planner asks to read your calendar. Allow access to follow the authorization code and token exchange, or decline to see where the flow stops. Both paths have a narrated opening and closing.
+
+## In this first release
+
+- Organize canvases in folder-backed workspaces. Use the minimap to pan or double-click it to fit the drawing. Each diagram lives in a readable `.dash` YAML file you can track in Git.
+- Search 3,400 illustrations and symbols. Choose which collections appear first in each workspace.
+- Animate individual messages, stagger a burst, split traffic across routes, or wait for several services to finish. Pause, scrub and replay the flow.
+- Add camera moves, subtitles, timed decisions and narration to a story. Share an interactive HTML file that plays offline.
+- Let an external agent draw through `dashctl` or MCP. Preview its proposed changes on the canvas before accepting them.
+
+## Installation
+
+Download **Dash-0.8.0-arm64.dmg** and drag Dash into **Applications**. Requires **macOS 14 or later on Apple silicon**. The app and disk image are signed and notarized.
+
+For optional offline narration, choose **Story → Narration → Install voices**. The four voices share a one-time download of about 129 MB. MP4 export requires FFmpeg with libx264.
+
+Dash checks for updates through Sparkle. Usage reporting is opt-in.</description>
+      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/dash-v0.8.0/Dash-0.8.0-arm64.dmg" sparkle:edSignature="kpvp8JCKDRcFShBg3cZ5hZMAQMCCE3UWLmtu2E+9oHJLZy43Fh3uURTMVLDNTvpmuFm+xWq6SM0CV6dwOlBcCA==" length="23973478" type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
