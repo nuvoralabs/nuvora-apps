@@ -13,7 +13,7 @@
 
 **Show what you mean.**
 
-Frame lets you draw directly over any app while you present. Circle a button, hold Space to click it, then highlight what changed. For teammates who missed the demo, capture the steps in a marked-up screenshot or record a walkthrough with your voice and camera.
+Frame lets you draw directly over any app while you present. Circle a button, hold Space to click it, then highlight what changed. For teammates who missed the demo, capture the steps in a marked-up screenshot or record a walkthrough with your voice and camera. Or let your agent do this for you, using the MCP & CLI support.
 
 <details>
 <summary><strong>Explore 10 Frame features</strong></summary>
