@@ -4,13 +4,13 @@
     <title>Forge</title>
     <link>https://github.com/nuvoralabs/nuvora-apps/releases</link>
     <item>
-      <title>Forge 0.7.0</title>
-      <pubDate>Thu, 17 Dec 2026 16:49:10 +0000</pubDate>
-      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/forge-v0.7.0</link>
-      <sparkle:version>0.7.0</sparkle:version>
-      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+      <title>Forge 0.8.0</title>
+      <pubDate>Thu, 17 Dec 2026 21:19:57 +0000</pubDate>
+      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/forge-v0.8.0</link>
+      <sparkle:version>0.8.0</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/forge-v0.7.0/Forge-0.7.0.dmg" sparkle:edSignature="24NNA3oM52RQdr9VWrZarpBqbdUD7IHqdK558Vg1wl72bGTZWsS1KSCNKaShy0FxgEJ+9PkQfCUbt6JcSWz9AA==" length="16332334" type="application/octet-stream"/>
+      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/forge-v0.8.0/Forge-0.8.0.dmg" sparkle:edSignature="L6v6P67klS6neDjbl8hKB4tRsDLctkPPo5IPeQD7GLAMDYj4EBFDP3l9NmlkCmZpOWNFdet7P8ESG3VN9d3vBw==" length="16368080" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
