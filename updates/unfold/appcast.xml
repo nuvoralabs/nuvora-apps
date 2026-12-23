@@ -4,14 +4,14 @@
     <title>Unfold</title>
     <link>https://github.com/nuvoralabs/nuvora-apps/releases</link>
     <item>
-      <title>Unfold 0.2.2</title>
-      <pubDate>Mon, 07 Dec 2026 13:24:02 +0000</pubDate>
-      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/unfold-v0.2.2</link>
-      <sparkle:version>0.2.2</sparkle:version>
-      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <title>Unfold 0.3.0</title>
+      <pubDate>Wed, 23 Dec 2026 10:26:22 +0000</pubDate>
+      <link>https://github.com/nuvoralabs/nuvora-apps/releases/tag/unfold-v0.3.0</link>
+      <sparkle:version>0.3.0</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description>Unfold for macOS 15 or later. Universal: Apple Silicon and Intel. Signed and notarized.</description>
-      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/unfold-v0.2.2/Unfold-0.2.2-universal.dmg" sparkle:edSignature="KKkQU6uflVERf01yjUShYLBM6stxussq55V9c7tgrAup4lo29gMhJzn24MqM5vT5G2wEE8T+0PYY9Pr+LAEcAw==" length="7072050" type="application/octet-stream" />
+      <enclosure url="https://github.com/nuvoralabs/nuvora-apps/releases/download/unfold-v0.3.0/Unfold-0.3.0-universal.dmg" sparkle:edSignature="lYrARmZhk0paue0HAQ+VZjWjEyo1oW5lwli8x8OGQ41PPNZnYkiMX98AvuFUIZonxvyeEjeANYbXhPhKeu8kAQ==" length="12513279" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
